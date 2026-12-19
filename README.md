@@ -234,8 +234,6 @@ This architecture avoids filesystem dependency issues while keeping deployment s
 
 ## Notes
 
-## Notes
-
 * The LinkedIn source document used during development is not included in the public repository for privacy reasons.
 * Cloned repositories (`repos/`) and local vector databases (`vector_db/`) are excluded from version control through `.gitignore`.
 * To update the chatbot knowledge base on Hugging Face Spaces, add or modify repositories and trigger a Factory Rebuild.
